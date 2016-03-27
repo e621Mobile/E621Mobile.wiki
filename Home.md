@@ -1,5 +1,7 @@
 Unfortunately after around 2 years giving support to this app, I am stopping it's development.
 
+I am really sorry it had come to this. I greatly enjoyed developing this ever since I was still on college. Right now, however, I find myself out of time to spend on making this even better, developing new features and fixing occasional bugs that pop up once in a while. Therefore, I have no option but to stop. 
+
 A recent change on the e621.net server has completely blocked every request sent from my app, and while it is pretty easy to solve that, this would only cause them problems, so I won't do that the usual, automatic way.
 
 Users who still wish to keep using the app can find a final release of mine [here](https://github.com/e621Mobile/E621Mobile/releases/tag/final). It does not send the app flag, so searches work as intended.
