@@ -11,3 +11,11 @@ I have also made all of the source code public, for both the Android app, and a 
 For anyone who wishes to fork the code, I encourage you to do that. I made a few changes to the master branch in order to make it working without any of those online apps. I also am available to help you by answering your questions on [e621@beastarman.info](mailto:e621@beastarman.info)
 
 Thank you very much for everyone's support!
+
+### For those who are interested in working on this project
+
+Now that the source code has been opened I no longer will provide any support to this app. I would like, though, to forward a concern from the official E621 staff
+
+The local search feature depends on a dump from all tags and tag aliases available on E621. This dump has proved to be a huge load on their servers, therefore app access had to be blocked.
+
+I would like to make just a small request regarding this. I do not wish to wipe all the local functionality because of this, so the course of action I'd take would be to write a new service - like the other django apps on this account - to clone the tag structure and them make the app request it from the service instead of directly from e621. That way the feature can live without being an issue for their servers.
